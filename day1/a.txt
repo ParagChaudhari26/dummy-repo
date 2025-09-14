@@ -1,0 +1,7 @@
+I am STARLORD.
+
+
+git inti --> file gets a symbol -> U
+git add filename1 filename2  -->  U symbol on the file changes to -> A
+// TO ADD ALL FILES IS STAGING AREA-->> git add .
+
