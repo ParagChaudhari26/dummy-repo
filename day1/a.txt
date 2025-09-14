@@ -1,12 +1,33 @@
 I am STARLORD.
 
 
-git inti --> file gets a symbol -> U
+git init --> file gets a symbol -> U
 git add filename1 filename2  -->  U symbol on the file changes to -> A
 // TO ADD ALL FILES IS STAGING AREA-->> git add .
 
 git commit -m "message" --> here we are commiting the changes to the repositary --> all A symbols disappear here
 
-----------------------------------------------------------------------------------------------------
+----------------------------------------------------------------------------------------------------------------
 
 //after commiting changes in a file and then you add new data to the file -->file gets a symbol -> M
+
+// now after getting symbol M , now you again have to commit that file --> git add filename
+                                                                           git commit -m "message"
+
+// after again commiting the changes to the repositary --> all A symbols disappear here
+ 
+-----------------------------------------------------------------------------------------------------------------
+
+gitignore:
+Gitignore is a file that tells git which files and folders to ignore. It is a way to prevent git from tracking certain files or folders. You can create a gitignore file and add list of files and folders to ignore by using the following command:
+
+Example:
+
+.gitignore_file
+node_modules
+.env
+
+Now, when you run the git status command, it will not show the node_modules and .env folders as being tracked by git.
+
+now you have to just do --> git add .gitignore
+                            git commit -m "message, eg-added gitignore file"
